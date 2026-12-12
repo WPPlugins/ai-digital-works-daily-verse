@@ -1,0 +1,26 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "ai-digital-works-daily-verse/verse",
+	"version": "1.0.0",
+	"title": "Daily Verse",
+	"category": "widgets",
+	"icon": "book-alt",
+	"description": "A Bible verse that changes every day.",
+	"keywords": [ "bible", "verse", "scripture", "daily" ],
+	"textdomain": "ai-digital-works-daily-verse",
+	"attributes": {
+		"title": { "type": "string", "default": "" },
+		"headingLevel": { "type": "number", "default": 2 },
+		"translation": { "type": "string", "default": "" },
+		"displayStyle": { "type": "string", "default": "" },
+		"showReference": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"spacing": { "margin": true }
+	},
+	"editorScript": "file:./index.js",
+	"style": "aidwdv-style"
+}

@@ -1,0 +1,123 @@
+/* AI Digital Works Daily Verse */
+.aidwdv {
+	--aidwdv-accent: #8a6d3b;
+	--aidwdv-bg: #fbf9f4;
+	--aidwdv-fg: #2b2b2b;
+	--aidwdv-muted: #5a5a5a;
+	box-sizing: border-box;
+	margin: 0 auto 1.5em;
+	max-width: 46rem;
+	padding: 1.5rem 1.75rem;
+	border-left: 4px solid var(--aidwdv-accent);
+	border-radius: 6px;
+	background: var(--aidwdv-bg);
+	color: var(--aidwdv-fg);
+}
+
+.aidwdv--dark {
+	--aidwdv-bg: #1f2328;
+	--aidwdv-fg: #f2f2f2;
+	--aidwdv-muted: #c9c9c9;
+}
+
+.aidwdv--inherit {
+	background: transparent;
+	color: inherit;
+	--aidwdv-fg: inherit;
+	--aidwdv-muted: inherit;
+}
+
+.aidwdv .aidwdv__title {
+	margin: 0 0 0.6em;
+	padding: 0;
+	font-size: 0.85em;
+	font-weight: 700;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: var(--aidwdv-muted);
+	line-height: 1.3;
+}
+
+.aidwdv .aidwdv__quote {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	background: none;
+	quotes: none;
+}
+
+.aidwdv .aidwdv__quote::before,
+.aidwdv .aidwdv__quote::after {
+	content: none;
+}
+
+.aidwdv .aidwdv__text {
+	margin: 0;
+	padding: 0;
+	font-size: 1.2em;
+	font-style: italic;
+	line-height: 1.6;
+	color: var(--aidwdv-fg);
+}
+
+.aidwdv .aidwdv__caption {
+	margin: 0.75em 0 0;
+	font-size: 0.95em;
+	color: var(--aidwdv-muted);
+}
+
+.aidwdv .aidwdv__ref {
+	font-style: normal;
+	font-weight: 700;
+	color: var(--aidwdv-accent);
+}
+
+.aidwdv--dark .aidwdv__ref {
+	color: #e8c98c;
+}
+
+.aidwdv--dark[style*="--aidwdv-accent"] .aidwdv__ref {
+	color: var(--aidwdv-accent);
+}
+
+.aidwdv--inherit .aidwdv__ref {
+	color: inherit;
+}
+
+.aidwdv .aidwdv__ref::before {
+	content: "\2014\00a0";
+	font-weight: 400;
+}
+
+.aidwdv .aidwdv__translation {
+	margin-left: 0.4em;
+	font-size: 0.85em;
+	letter-spacing: 0.04em;
+	opacity: 0.85;
+}
+
+/* Narrow areas such as sidebars. */
+.aidwdv-widget .aidwdv,
+.aidwdv-block .aidwdv.is-compact {
+	padding: 1rem 1.1rem;
+}
+
+.aidwdv-widget .aidwdv .aidwdv__text {
+	font-size: 1.05em;
+}
+
+@media (max-width: 600px) {
+	.aidwdv {
+		padding: 1.1rem 1.15rem;
+	}
+
+	.aidwdv .aidwdv__text {
+		font-size: 1.05em;
+	}
+}
+
+@media (forced-colors: active) {
+	.aidwdv {
+		border-left-color: CanvasText;
+	}
+}

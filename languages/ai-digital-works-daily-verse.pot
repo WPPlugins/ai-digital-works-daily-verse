@@ -1,0 +1,204 @@
+# Copyright (C) 2026 AI Digital Works
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-10T18:52:23+00:00\n"
+"Project-Id-Version: AI Digital Works Daily Verse 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ai-digital-works-daily-verse\n"
+"X-Domain: ai-digital-works-daily-verse\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: ai-digital-works-daily-verse.php:3
+#: includes/class-aidwdv-widget.php:23
+#: includes/settings.php:20
+msgid "AI Digital Works Daily Verse"
+msgstr ""
+
+#. Author URI of the plugin
+#: ai-digital-works-daily-verse.php:10
+msgid "https://aidigitalworks.com/"
+msgstr ""
+
+#. Description of the plugin
+#: ai-digital-works-daily-verse.php:5
+msgid "Shows a different Bible verse every day from a built-in list of 400 public-domain verses (KJV or WEB). No external services, cache-friendly. Shortcode, block and widget."
+msgstr ""
+
+#. Author of the plugin
+#: ai-digital-works-daily-verse.php:9
+msgid "AI Digital Works"
+msgstr ""
+
+#: includes/class-aidwdv-widget.php:26
+msgid "A Bible verse that changes every day."
+msgstr ""
+
+#: includes/class-aidwdv-widget.php:63
+msgid "Verse of the Day"
+msgstr ""
+
+#: includes/class-aidwdv-widget.php:79
+#: includes/class-aidwdv-widget.php:80
+#: includes/class-aidwdv-widget.php:82
+#: blocks/daily-verse/index.js:67
+#: blocks/daily-verse/index.js:82
+#: blocks/daily-verse/index.js:98
+msgid "Site default"
+msgstr ""
+
+#: includes/class-aidwdv-widget.php:83
+#: blocks/daily-verse/index.js:99
+msgid "Show"
+msgstr ""
+
+#: includes/class-aidwdv-widget.php:84
+#: blocks/daily-verse/index.js:100
+msgid "Hide"
+msgstr ""
+
+#: includes/class-aidwdv-widget.php:88
+msgid "Translation:"
+msgstr ""
+
+#: includes/class-aidwdv-widget.php:89
+msgid "Display style:"
+msgstr ""
+
+#: includes/class-aidwdv-widget.php:90
+msgid "Reference:"
+msgstr ""
+
+#: includes/class-aidwdv-widget.php:94
+msgid "Title:"
+msgstr ""
+
+#: includes/functions.php:46
+msgid "King James Version (KJV)"
+msgstr ""
+
+#: includes/functions.php:47
+msgid "World English Bible (WEB)"
+msgstr ""
+
+#: includes/functions.php:58
+#: blocks/daily-verse/index.js:83
+msgid "Light"
+msgstr ""
+
+#: includes/functions.php:59
+#: blocks/daily-verse/index.js:84
+msgid "Dark"
+msgstr ""
+
+#: includes/functions.php:60
+#: blocks/daily-verse/index.js:85
+msgid "Inherit from theme"
+msgstr ""
+
+#: includes/functions.php:331
+msgid "Settings"
+msgstr ""
+
+#: includes/settings.php:21
+msgid "Daily Verse"
+msgstr ""
+
+#: includes/settings.php:44
+#: blocks/daily-verse/index.js:64
+msgid "Translation"
+msgstr ""
+
+#: includes/settings.php:45
+#: blocks/daily-verse/index.js:79
+msgid "Display style"
+msgstr ""
+
+#: includes/settings.php:46
+#: blocks/daily-verse/index.js:95
+msgid "Reference"
+msgstr ""
+
+#: includes/settings.php:47
+msgid "Accent color"
+msgstr ""
+
+#: includes/settings.php:97
+msgid "\"Inherit from theme\" uses your theme's text color and background."
+msgstr ""
+
+#: includes/settings.php:108
+msgid "Show the reference (for example \"John 3:16\") under the verse"
+msgstr ""
+
+#: includes/settings.php:121
+msgid "Optional hex color for the quote bar and reference, for example #2f6f4f. Leave empty for the default."
+msgstr ""
+
+#: includes/settings.php:141
+msgid "How to show the verse"
+msgstr ""
+
+#: includes/settings.php:143
+msgid "Block editor: add the \"Daily Verse\" block."
+msgstr ""
+
+#: includes/settings.php:144
+msgid "Widgets: add the \"AI Digital Works Daily Verse\" widget."
+msgstr ""
+
+#: includes/settings.php:146
+msgid "Anywhere else (page builders, classic editor):"
+msgstr ""
+
+#: includes/settings.php:151
+msgid "Today's verse"
+msgstr ""
+
+#: blocks/daily-verse/index.js:35
+msgid "Verse settings"
+msgstr ""
+
+#: blocks/daily-verse/index.js:39
+msgid "Heading (optional)"
+msgstr ""
+
+#: blocks/daily-verse/index.js:49
+msgid "Heading level"
+msgstr ""
+
+#: blocks/daily-verse/block.json
+msgctxt "block title"
+msgid "Daily Verse"
+msgstr ""
+
+#: blocks/daily-verse/block.json
+msgctxt "block description"
+msgid "A Bible verse that changes every day."
+msgstr ""
+
+#: blocks/daily-verse/block.json
+msgctxt "block keyword"
+msgid "bible"
+msgstr ""
+
+#: blocks/daily-verse/block.json
+msgctxt "block keyword"
+msgid "verse"
+msgstr ""
+
+#: blocks/daily-verse/block.json
+msgctxt "block keyword"
+msgid "scripture"
+msgstr ""
+
+#: blocks/daily-verse/block.json
+msgctxt "block keyword"
+msgid "daily"
+msgstr ""
